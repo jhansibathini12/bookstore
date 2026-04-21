@@ -1,0 +1,35 @@
+.banner {
+    height: 100%;
+    padding:10px;
+    background-color: #fae0e4;
+}
+
+.home-bg {
+    height: 100vh;
+}    
+
+.banner-text {
+    width: 50%;
+}
+
+.banner-text h1{
+    font-size: 100px;
+    color: #1d3557;
+    font-family: "Roboto";
+}
+
+.banner-text p{
+    font-size: 15px;
+    color: black;
+}
+
+.banner-text button{
+    color: #f1faee;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    background-color: #e63946;
+    border-width:0px;
+    height: 40px;
+    width: 120px;
+}

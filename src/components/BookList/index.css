@@ -1,0 +1,27 @@
+li{
+    list-style: none;
+}
+.search-input-cont{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+}
+.search-input{
+    border-radius: 8px;
+    height:40px;
+    width: 450px;
+    padding:5px;
+    border:1px solid gray;
+}
+.search-btn{
+    background-color: orange;
+    border:1px solid orange;
+    border-style:solid;
+    border-left:none;
+
+
+}
+.search-icon{
+    height:30px;
+    border-radius:10px;
+}
