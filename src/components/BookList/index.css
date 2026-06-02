@@ -1,27 +1,187 @@
-li{
-    list-style: none;
-}
-.search-input-cont{
+.booklist-page-bg {
+    min-height: 100vh;
+    background-color: #f8f9fa;
     display: flex;
-    justify-content: flex-end;
-    padding: 10px;
+    flex-direction: column;
 }
-.search-input{
+
+.booklist-content-container {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    gap: 30px;
+}
+
+.filters-sidebar {
+    width: 280px;
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    height: fit-content;
+    flex-shrink: 0;
+}
+
+.filters-heading {
+    font-size: 20px;
+    color: #1d3557;
+    margin-top: 0px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.filter-divider {
+    border: none;
+    height: 1px;
+    background-color: #e9ecef;
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.filter-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 8px;
+}
+
+.search-input-field {
+    height: 40px;
     border-radius: 8px;
-    height:40px;
-    width: 450px;
-    padding:5px;
-    border:1px solid gray;
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    outline: none;
+    font-size: 14px;
+    width: 100%;
 }
-.search-btn{
+
+.search-input-field:focus {
+    border-color: orange;
+}
+
+.price-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.price-value {
+    font-size: 14px;
+    font-weight: 700;
+    color: orange;
+}
+
+.price-slider {
+    width: 100%;
+    accent-color: orange;
+    cursor: pointer;
+}
+
+.price-min-max {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #6c757d;
+    margin-top: 4px;
+}
+
+.sort-dropdown {
+    height: 40px;
+    border-radius: 8px;
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    outline: none;
+    font-size: 14px;
+    width: 100%;
+    cursor: pointer;
+    background-color: white;
+}
+
+.sort-dropdown:focus {
+    border-color: orange;
+}
+
+.reset-btn {
+    height: 40px;
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid orange;
+    color: orange;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
     background-color: orange;
-    border:1px solid orange;
-    border-style:solid;
-    border-left:none;
-
-
+    color: white;
 }
-.search-icon{
-    height:30px;
-    border-radius:10px;
+
+.books-list-container {
+    flex-grow: 1;
+}
+
+.loader-container {
+    display: flex;
+    height: 60vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.books-grid {
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.no-books-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.no-books-image {
+    width: 250px;
+    height: auto;
+    margin-bottom: 24px;
+}
+
+.no-books-heading {
+    font-size: 24px;
+    color: #1d3557;
+    margin-bottom: 12px;
+}
+
+.no-books-description {
+    font-size: 16px;
+    color: #6c757d;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .booklist-content-container {
+        flex-direction: column;
+    }
+    
+    .filters-sidebar {
+        width: 100%;
+    }
 }
