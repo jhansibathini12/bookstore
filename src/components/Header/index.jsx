@@ -1,7 +1,13 @@
+import { useContext } from 'react';
+import CartContext from '../../context/CartContext';
 import './index.css';
 import { Link } from 'react-router';
 import { GrFavorite, GrCart } from 'react-icons/gr';
+
 const Header = () => {
+    const { cartList, favoritesList } = useContext(CartContext);
+    const cartCount = cartList.reduce((acc, item) => acc + item.quantity, 0);
+
     return (
         <header className="header-container">
             <nav className="nav-container">
@@ -22,13 +28,19 @@ const Header = () => {
 
                 </ul>
                 <div className='icons-container'>
-                    <div className='icon-bg'>
-                        <GrFavorite />
-                    </div>
+                    <Link to="/favorites" className='icon-bg-link'>
+                        <div className='icon-bg'>
+                            <GrFavorite />
+                            {favoritesList.length > 0 && <span className="cart-badge">{favoritesList.length}</span>}
+                        </div>
+                    </Link>
 
-                    <div className='icon-bg'>
-                        <GrCart />
-                    </div>
+                    <Link to="/cart" className='icon-bg-link'>
+                        <div className='icon-bg'>
+                            <GrCart />
+                            {cartCount > 0 && <span className="cart-badge">{cartCount}</span>}
+                        </div>
+                    </Link>
 
                 </div>
             </nav>
